@@ -1,0 +1,5 @@
+{
+  "name": "Quran Reader",
+  "description": "A mobile-first, fully responsive Quran web application with multiple translations, transliterations, audio recitations, and customizable reading experience.",
+  "requestFramePermissions": []
+}
